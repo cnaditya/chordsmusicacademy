@@ -6,7 +6,7 @@ Dated log of changes to the CRM (`crm.html`, `netlify/functions/pay-admin-studen
 
 ## 2026-11-22
 
-**New student: Nishmay (CMA-2026-146) — Guitar, 6 Months, offline**
+**New student: Nishmaie (CMA-2026-146; first entered as "Nishmay", name corrected same day) — Guitar, 6 Months, offline**
 - Added via `crm_add`, enrollment/cycle_start 2026-11-22, due 2027-05-22, `amount_due: 0` (paid in full, so the auto-receipt path was skipped).
 - Receipt #1059 note added manually: ₹13000 = course fee ₹12,500 + registration ₹500, Cash, dated 2026-11-22. PDF generated with `chords-ads-automation/crm_receipt_pdf.py`.
 - Teacher, class days/time not yet set.
