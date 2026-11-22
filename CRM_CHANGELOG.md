@@ -6,6 +6,10 @@ Dated log of changes to the CRM (`crm.html`, `netlify/functions/pay-admin-studen
 
 ## 2026-11-22
 
+**Deekshita Maddula (CMA-2026-141) — annual balance paid, Receipt #1060**
+- ₹14,000 balance paid by Card on 2026-11-22 (₹6,000 already paid 3 Nov, Receipt #1053; Rs.20,000 annual total).
+- Per her 3-Nov billing note, did NOT use `crm_mark_paid`; set via `crm_update`: amount_due 0, due_date 2027-11-03, cycle_start 2026-11-03. Receipt note added manually.
+
 **New student: Nishmaie (CMA-2026-146; first entered as "Nishmay", name corrected same day) — Guitar, 6 Months, offline**
 - Added via `crm_add`, enrollment/cycle_start 2026-11-22, due 2027-05-22, `amount_due: 0` (paid in full, so the auto-receipt path was skipped).
 - Receipt #1059 note added manually: ₹13000 = course fee ₹12,500 + registration ₹500, Cash, dated 2026-11-22. PDF generated with `chords-ads-automation/crm_receipt_pdf.py`.
