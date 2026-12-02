@@ -4,6 +4,11 @@ Dated log of changes to the CRM (`crm.html`, `netlify/functions/pay-admin-studen
 
 ---
 
+## 2026-12-02
+
+**Devansh (CMA-2026-030) — due date extended**
+- `due_date` 2026-12-01 → 2026-12-15 via `crm_update`, per Aaditya. Amount due (Rs.13,194), cycle_start and status unchanged. Note added in Rs. format so it isn't counted as a payment.
+
 ## 2026-11-22
 
 **Deekshita Maddula (CMA-2026-141) — annual balance paid, Receipt #1060**
